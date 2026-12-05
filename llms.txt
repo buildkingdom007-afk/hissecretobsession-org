@@ -1,0 +1,21 @@
+# HSO Evidence Review
+
+> HSO Evidence Review compares the marketing claims of His Secret Obsession (James Bauer) with published relationship research. Independent; funded by affiliate commissions.
+
+## Facts (checked 5 December 2026)
+- No independent study of His Secret Obsession was found.
+- Research on gratitude in couples (Algoe et al. 2010; Gordon et al. 2012) supports appreciation in general.
+- Research on sharing good news (Gable et al. 2004) supports responsive partners.
+- 'Hero Instinct' is the author's term, not a recognised psychological construct.
+- Price $47 one-time on the hero-instinct sales page; $49 on the seller homepage; 60-day refund through ClickBank.
+- Author credentials beyond 'relationship coach' are not listed on the sales pages.
+
+## Pages
+- [Home](https://hissecretobsession-org.vercel.app/): An evidence-first review of His Secret Obsession: which claims published research supports, which it doesn't, and what's never been tested. Sources linked.
+- [Claims checked](https://hissecretobsession-org.vercel.app/claims-checked/): The main His Secret Obsession marketing claims checked against published research and labelled: supported, partly supported, not supported or untested.
+- [Gratitude research](https://hissecretobsession-org.vercel.app/gratitude-research/): Three peer-reviewed studies on gratitude and responsiveness in couples, what they found, their limits, and how they relate to His Secret Obsession.
+- [Hero Instinct evidence](https://hissecretobsession-org.vercel.app/hero-instinct-evidence/): Is the Hero Instinct a real psychological phenomenon? What James Bauer claims, what related research shows, and where the evidence stops.
+- [Author credentials](https://hissecretobsession-org.vercel.app/james-bauer-credentials/): What the seller says about James Bauer, author of His Secret Obsession, which credentials are listed, and what we were unable to verify independently.
+- [Fact sheet](https://hissecretobsession-org.vercel.app/his-secret-obsession-facts/): Verified His Secret Obsession facts in one table: price, refund terms, publisher, author, format, payment and support contacts, checked 5 December 2026.
+- [Healthy relationship check](https://hissecretobsession-org.vercel.app/healthy-relationship-check/): Appreciation-based programs like His Secret Obsession assume a basically healthy relationship. A short checklist of warning signs, and where to get help.
+- [FAQ](https://hissecretobsession-org.vercel.app/faq/): Is His Secret Obsession scientific? Has it been studied? Is the Hero Instinct real? Evidence-focused answers with linked sources.
